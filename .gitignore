@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+db.sqlite3
+.env
+*.log
+.idea/
+.vscode/
+
+# Arquivos pessoais — não versionar
+NOTAS_PESSOAIS.md
+*.pdf
